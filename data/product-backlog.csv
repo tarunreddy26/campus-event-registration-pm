@@ -1,0 +1,20 @@
+id,epic,user_story,story_points,priority,sprint,status
+US-01,Auth,"As a student, I can sign up and log in so I can register for events",5,Must,1,Done
+US-02,Auth,"As a user, I have a profile and role (student/organizer/admin)",3,Must,1,Done
+US-03,Discovery,"As a student, I can browse a list of upcoming events",5,Must,1,Done
+US-04,Discovery,"As a student, I can view an event's detail page",3,Must,1,Done
+US-05,Discovery,"As a student, I can search and filter events by date/category",5,Should,1,Done
+US-06,Registration,"As a student, I can register/RSVP for an event",5,Must,2,Done
+US-07,Registration,"As a student, I can cancel my registration",2,Must,2,Done
+US-08,Registration,"As an organizer, registration respects capacity and waitlist",8,Must,2,Done
+US-09,Organizer,"As an organizer, I can create and edit an event",5,Must,2,Done
+US-10,Organizer,"As an organizer, I can view who registered",3,Should,2,Done
+US-11,Attendance,"As an organizer, each registration has a QR code",5,Must,3,Done
+US-12,Attendance,"As an organizer, I can scan a QR to mark attendance",8,Must,3,Done
+US-13,Notifications,"As a student, I get a confirmation email on registration",3,Must,3,Done
+US-14,Notifications,"As a student, I get a reminder email before the event",3,Should,3,Done
+US-15,Reporting,"As an organizer, I see a dashboard of my events",5,Should,4,Done
+US-16,Reporting,"As an organizer, I see registered vs attended and export CSV",5,Must,4,Done
+US-17,Reporting,"As an admin, I see campus-wide turnout stats",3,Could,4,Done
+US-18,Quality,"UAT pass and high-severity defect closure",5,Must,4,Done
+US-19,Notifications,"As a student, I get an SMS reminder",5,Won't,,Deferred
